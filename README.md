@@ -14,9 +14,9 @@ I work AI-first: I direct coding agents with Claude Code, and I own the architec
 ## Stack
 
 - **Mobile:** Flutter, Dart, Riverpod, Clean Architecture, Firebase, Google Maps
+- **AI:** Claude Code, agentic workflows, MCP
 - **Delivery:** Fastlane, GitHub Actions
 - **Backend and web:** Spring Boot, PostgreSQL, Nuxt/Vue
-- **AI:** Claude Code, agentic workflows, MCP
 
 Most of my work lives in private client repositories.
 
