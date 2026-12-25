@@ -2,6 +2,8 @@
 
 Flutter Developer based in Mérida, México. 7+ years with Flutter and Dart, 12+ years in software development.
 
+I work AI-first: I direct coding agents with Claude Code, and I own the architecture and the code review.
+
 ## Published apps
 
 150K+ combined downloads.
@@ -14,6 +16,7 @@ Flutter Developer based in Mérida, México. 7+ years with Flutter and Dart, 12+
 - **Mobile:** Flutter, Dart, Riverpod, Clean Architecture, Firebase, Google Maps
 - **Delivery:** Fastlane, GitHub Actions
 - **Backend and web:** Spring Boot, PostgreSQL, Nuxt/Vue
+- **AI:** Claude Code, agentic workflows, MCP
 
 Most of my work lives in private client repositories.
 
